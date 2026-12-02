@@ -34,3 +34,6 @@ I'm interested in software engineering, particularly building, testing, and eval
 I'm seeking software engineering internships where I can apply my technical skills and continue growing as an engineer.
 
 [LinkedIn](https://www.linkedin.com/in/vedamanchana/)
+
+
+**Email:** [manchana.veda@gmail.com](mailto:manchana.veda@gmail.com)
