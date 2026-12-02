@@ -20,6 +20,7 @@ I'm interested in software engineering, particularly building, testing, and eval
 | [Anote AI Studio — LLM Benchmarking](https://github.com/Break-Through-Tech/Anote-1C-building-high-quality-datasets-and-evaluation-frameworks-for-ai-coding-assistants) | Data preprocessing, benchmarking, and evaluation of how prompt structure affects AI assistant performance. |
 | [AI4ALL — EEG Emotion Recognition](https://github.com/veda-manchana/AI4ALL_Project-EEG) | Machine learning classification of emotions using EEG data collected during gameplay. |
 | [Peer-to-Peer File Sharing System](https://github.com/sathwika21n/CS4390-Computer-Networks-Project) | Contributed the C downloader and helped integrate it with the team's tracker and peer components. |
+| [UTDesign EPICS — Vets4Warriors](https://github.com/UTDallasEPICS/vets4war) | Research forecasting methods for inbound call volume to support staffing decisions. |
 
 ### Current and Previous Experience
 
