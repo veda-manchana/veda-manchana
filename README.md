@@ -1,39 +1,29 @@
 # Hi, I'm Veda Manchana
 
-I'm a Computer Science honors student at The University of Texas at Dallas and a Break Through Tech AI Fellow, graduating in December 2027.
+I'm a Computer Science honors student at The University of Texas at Dallas (December 2027) and a Break Through Tech AI Fellow. I'm interested in software engineering for AI and ML applications, especially building tools and evaluating how well they work.
 
-I'm interested in software engineering, particularly building, testing, and evaluating applications that use artificial intelligence and machine learning.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/vedamanchana/)
+[![Email](https://img.shields.io/badge/Email-475569?style=flat)](mailto:manchana.veda@gmail.com)
 
-### Technical Skills
+## Technical Skills
 
-- **Languages:** Python, C, C++, Java, JavaScript
-- **AI & Machine Learning:** scikit-learn, pandas, NumPy, LLM evaluation, data preprocessing
-- **Web Development:** Vue.js, Nuxt.js, React
-- **Tools:** Git, GitHub, Linux, Jupyter Notebook
+**Languages** · ![Python](https://img.shields.io/badge/Python-475569?style=flat) ![C](https://img.shields.io/badge/C-475569?style=flat) ![C++](https://img.shields.io/badge/C%2B%2B-475569?style=flat) ![Java](https://img.shields.io/badge/Java-475569?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-475569?style=flat)
 
-### Selected Projects
+**AI & data** · ![scikit-learn](https://img.shields.io/badge/scikit--learn-475569?style=flat) ![pandas](https://img.shields.io/badge/pandas-475569?style=flat) ![NumPy](https://img.shields.io/badge/NumPy-475569?style=flat)
 
-[![GitHub portfolio: 4 pinned projects](https://img.shields.io/badge/GitHub_portfolio-4_pinned_projects-475569?style=flat)](https://github.com/veda-manchana)
+**Web** · ![Vue.js](https://img.shields.io/badge/Vue.js-475569?style=flat) ![Nuxt](https://img.shields.io/badge/Nuxt-475569?style=flat) ![React](https://img.shields.io/badge/React-475569?style=flat) ![Node.js](https://img.shields.io/badge/Node.js-475569?style=flat) ![Prisma](https://img.shields.io/badge/Prisma-475569?style=flat)
 
-| Project | Description |
-| --- | --- |
-| [Anote AI Studio — LLM Benchmarking](https://github.com/Break-Through-Tech/Anote-1C-building-high-quality-datasets-and-evaluation-frameworks-for-ai-coding-assistants) | Data preprocessing, benchmarking, and evaluation of how prompt structure affects AI assistant performance. |
-| [AI4ALL — EEG Emotion Recognition](https://github.com/veda-manchana/AI4ALL_Project-EEG) | Machine learning classification of emotions using EEG data collected during gameplay. |
-| [Peer-to-Peer File Sharing System](https://github.com/sathwika21n/CS4390-Computer-Networks-Project) | Contributed the C downloader and helped integrate it with the team's tracker and peer components. |
-| [UTDesign EPICS — Vets4Warriors](https://github.com/UTDallasEPICS/vets4war) | Research forecasting methods for inbound call volume to support staffing decisions. |
+**Tools** · ![Git](https://img.shields.io/badge/Git-475569?style=flat) ![Linux](https://img.shields.io/badge/Linux-475569?style=flat) ![Jupyter](https://img.shields.io/badge/Jupyter-475569?style=flat)
 
-### Current and Previous Experience
+## Featured Projects
 
-- **Break Through Tech AI Studio:** LLM benchmarking and evaluation with Anote.
-- **UTDesign EPICS:** Call volume forecasting research for Vets4Warriors.
-- **UTDesign EPICS:** Bilingual therapy management platform development.
-- **Undergraduate CS Grader:** Reviewing computer science coursework and providing feedback.
+- **[Anote AI Studio — LLM Benchmarking](https://github.com/Break-Through-Tech/Anote-1C-building-high-quality-datasets-and-evaluation-frameworks-for-ai-coding-assistants)** · I worked on data preprocessing, benchmarking, and evaluation. Our team used Python to study how prompt structure affects AI assistant performance across 60 JobBench Easy trials and 40 core TerminalBench trials.
+- **[AI4ALL — EEG Emotion Recognition](https://github.com/veda-manchana/AI4ALL_Project-EEG)** · I helped preprocess gameplay EEG data and compare classifiers using Python and scikit-learn. In our team's documented binary classification experiment, Random Forest reached 62.9% accuracy.
+- **[UTDesign EPICS — Vets4Warriors Call Volume Forecasting](https://github.com/UTDallasEPICS/vets4war)** · I research forecasting methods for inbound calls and help define the historical data the team needs to support staffing decisions.
+- **[Peer-to-Peer File Sharing System](https://github.com/sathwika21n/CS4390-Computer-Networks-Project)** · I implemented a C downloader that requests chunks over TCP and reconstructs files by byte offset. Seven local tests passed against a mock peer. I also contributed to integration with the team's tracker and peer components.
 
-### Connect with Me
+## Experience
 
-I'm seeking software engineering internships where I can apply my technical skills and continue growing as an engineer.
-
-[LinkedIn](https://www.linkedin.com/in/vedamanchana/)
-
-
-**Email:** [manchana.veda@gmail.com](mailto:manchana.veda@gmail.com)
+- **Break Through Tech AI Fellow** · Completed Machine Learning Foundations and joined the Anote-sponsored AI Studio team.
+- **UTDesign EPICS** · Researching call volume forecasting with Vets4Warriors. Previously built features for translation, therapy notes, and session management in a bilingual web platform using Vue and Nuxt.
+- **Undergraduate CS Grader, UT Dallas** · Review coursework against course rubrics and give students feedback on their reasoning.
