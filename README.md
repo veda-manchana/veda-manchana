@@ -13,6 +13,8 @@ I'm interested in software engineering, particularly building, testing, and eval
 
 ### Selected Projects
 
+[![GitHub portfolio: 4 pinned projects](https://img.shields.io/badge/GitHub_portfolio-4_pinned_projects-475569?style=flat)](https://github.com/veda-manchana)
+
 | Project | Description |
 | --- | --- |
 | [Anote AI Studio — LLM Benchmarking](https://github.com/Break-Through-Tech/Anote-1C-building-high-quality-datasets-and-evaluation-frameworks-for-ai-coding-assistants) | Data preprocessing, benchmarking, and evaluation of how prompt structure affects AI assistant performance. |
