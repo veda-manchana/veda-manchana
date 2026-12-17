@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="215" viewBox="0 0 880 215" role="img" aria-labelledby="t">
+<title id="t">Veda Manchana — software engineering and applied AI/ML</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101c34"/><stop offset="1" stop-color="#18294a"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0v30" fill="none" stroke="#7993c3" stroke-opacity=".14"/></pattern><clipPath id="frame"><rect x="1" y="1" width="878" height="213" rx="17"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="880" height="215" fill="url(#bg)"/><rect y="38" width="880" height="177" fill="url(#grid)"/><rect width="880" height="38" fill="#203150"/><path d="M0 38h880" stroke="#405678"/>
+<circle cx="22" cy="19" r="4.25" fill="#c8b7f5"/><circle cx="38" cy="19" r="4.25" fill="#87b2fd"/><circle cx="54" cy="19" r="4.25" fill="#70d6bd"/>
+<text x="74" y="23" fill="#d0dcf6" font-size="12" font-family="monospace">~/veda-manchana</text>
+<g fill="none" stroke-width="1.4"><path d="M0 177h65l22-19h85l23-26" stroke="#657db5"/><path d="M708 97h54l24-20h94M711 157h45l25 21h99" stroke="#5f78af"/></g>
+<circle cx="195" cy="132" r="3.5" fill="#c7b6fa"/><circle cx="708" cy="97" r="3.5" fill="#8eb8ff"/><circle cx="711" cy="157" r="3.5" fill="#76dbc5"/>
+<text x="440" y="82" text-anchor="middle" fill="#84e0cb" font-family="monospace" font-size="15">❯ whoami</text>
+<text x="440" y="136" text-anchor="middle" fill="#f3f6ff" font-family="Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-1.4">Veda Manchana</text>
+<text x="440" y="172" text-anchor="middle" fill="#c5d4f5" font-family="Arial,sans-serif" font-size="20">Software engineering and applied AI/ML</text>
+</g><rect x=".75" y=".75" width="878.5" height="213.5" rx="17" fill="none" stroke="#4d6490" stroke-width="1.5"/></svg>
